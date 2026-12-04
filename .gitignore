@@ -2,3 +2,6 @@ rbuf
 obj/
 *.o
 .cache/
+perf.data
+results/
+compile_commands.json
